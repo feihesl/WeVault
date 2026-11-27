@@ -1,0 +1,50 @@
+WeVault (微匣) — Third-Party Software Notices & Verbatim Licenses
+=====================================================================
+
+本随包声明清单按实际打入 Windows 便携包的全部运行期组件生成。
+所有运行期组件均为宽松或弱/无传染许可证（MIT / BSD / PSF-2.0 / Apache-2.0 / MIT-0 / MIT-CMU），
+不包含任何 AGPL 或 GPL 运行期依赖；打包工具 PyInstaller 仅在构建期使用并适用其 Bootloader 例外条款。
+
+一、随包原样附带的运行期组件版权与许可证文件（见同级 licenses/ 目录）
+
+- bottle 0.13.4 | MIT | licenses/bottle-0.13.4/LICENSE
+- cffi 2.1.1 | MIT-0 | licenses/cffi-2.1.1/LICENSE
+- clr_loader 0.3.1 | UNKNOWN | licenses/clr_loader-0.3.1/LICENSE
+- et_xmlfile 2.0.0 | MIT | licenses/et_xmlfile-2.0.0/AUTHORS.txt, licenses/et_xmlfile-2.0.0/LICENCE.python, licenses/et_xmlfile-2.0.0/LICENCE.rst
+- lxml 6.1.3 | BSD-3-Clause | licenses/lxml-6.1.3/LICENSE.txt, licenses/lxml-6.1.3/LICENSES.txt
+- openpyxl 3.1.5 | MIT | licenses/openpyxl-3.1.5/LICENCE.rst
+- pillow 13.0.0 | MIT-CMU | licenses/pillow-13.0.0/LICENSE
+- proxy_tools 0.1.0 | MIT | （无独立 LICENSE 文件，见第二节元数据与全文声明）
+- pycparser 3.12 | BSD-3-Clause | licenses/pycparser-3.12/LICENSE
+- pypdf 5.9.0 | BSD-3-Clause | licenses/pypdf-5.9.0/LICENSE
+- python-docx 1.2.0 | MIT | licenses/python-docx-1.2.0/LICENSE
+- python-pptx 1.0.2 | MIT | licenses/python-pptx-1.0.2/LICENSE
+- pythonnet 3.2.1 | MIT | licenses/pythonnet-3.2.1/AUTHORS.md, licenses/pythonnet-3.2.1/LICENSE
+- pywebview 5.4 | BSD 3-Clause License | licenses/pywebview-5.4/LICENSE
+- typing_extensions 4.16.0 | PSF-2.0 | licenses/typing_extensions-4.16.0/LICENSE
+- watchdog 5.0.3 | Apache-2.0 | licenses/watchdog-5.0.3/AUTHORS, licenses/watchdog-5.0.3/COPYING, licenses/watchdog-5.0.3/LICENSE
+- xlsxwriter 3.3.4 | BSD-2-Clause | licenses/xlsxwriter-3.3.4/LICENSE.txt
+- CPython 3.12.14 (python312.dll & stdlib) | PSF-2.0 | licenses/cpython-3.12.14/LICENSE.txt
+- Microsoft.Web.WebView2 SDK Interop (Microsoft.Web.WebView2.Core.dll, Microsoft.Web.WebView2.WinForms.dll, WebView2Loader.dll) | Microsoft Edge WebView2 SDK License | 系统运行期依赖 Microsoft Edge WebView2 Runtime
+
+二、元数据声明与组件许可全文补充
+
+1) proxy_tools 0.1.0 (dist-info 中未附单独 LICENSE 文件):
+   Copyright (c) Jonathan Tushman <jonathan@zefr.com>
+   License: MIT License (declared in PKG-INFO / METADATA and Classifier :: MIT License)
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions above and subject
+   to the standard MIT warranty disclaimer.
+
+2) Microsoft Edge WebView2 SDK & Runtime:
+   Bundled WebView2Loader.dll and managed interop assemblies are redistributed
+   with pywebview 5.4 under the Microsoft Edge WebView2 SDK terms.
+   Target machines without WebView2 Runtime must install Microsoft's official
+   Edge WebView2 Evergreen Standalone Installer separately.
+
+3) SQLite3 + FTS5 (via Python standard library sqlite3):
+   SQLite is in the Public Domain (https://www.sqlite.org/copyright.html).

@@ -1,0 +1,11 @@
+{
+  "app": "WeVault",
+  "name_zh": "微存",
+  "version": "0.3.3",
+  "tag": "v0.3.3",
+  "published_at": "2026-11-27T16:01:52Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip",
+  "sha256": "064f014f19edfc47c1af8e54647bbe7d22aeb64c7e27801fdb0ec98f45f3f0ce",
+  "size_mb": 27.36,
+  "notes": "首个公开便携版：支持微信/QQ/飞书/钉钉等多应用自动探测与按来源-日期归档、全正文检索、大文件查找、全列表排序与多选移入回收站，并内置一键同步更新工具。"
+}
