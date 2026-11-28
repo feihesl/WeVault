@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.5`（发布于 `2026-11-28T07:19:03Z`）
+- **最新版本**：`v0.3.6`（发布于 `2026-11-28T11:35:12Z`）
 - **立即下载**：[WeVault-win64-portable.zip（27.46 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`dad91c10ebb2d3e8a25ae6889579fa382d50999cc3f9bf70fae2a98a2e5faf02`
+- **安装包 SHA-256 校验值**：`6ef6e69f63e974217dd586e1092e6af3f7be62532c5b654021343e6480f2010b`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.5）
+## 最近更新（v0.3.6）
 
-微存 WeVault v0.3.5 功能优化与稳定性更新。
+微存 WeVault v0.3.6 功能优化与稳定性更新。
