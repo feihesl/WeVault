@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.7",
-  "tag": "v0.3.7",
-  "published_at": "2026-11-28T14:06:54Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.7/WeVault-win64-portable.zip",
-  "sha256": "ba564cc761d65bacc57471d0309ba76d0c48a1f1e29cd4039a092121347f6270",
-  "size_mb": 27.46,
-  "notes": "微存 WeVault v0.3.7 功能优化与稳定性更新。"
+  "version": "0.3.9",
+  "tag": "v0.3.9",
+  "published_at": "2026-11-28T14:51:11Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.9/WeVault-win64-portable.zip",
+  "sha256": "001c00294d0474906257d70ee4de0f2f6c7497b1dd610788bcc3a8507a0f8aea",
+  "size_mb": 29.83,
+  "notes": "合入单文件增量索引、保险箱体检、微信/QQ自动下载引导、桌面快捷方式、左下角常驻更新弹窗、开机自启、托盘最小化、极速发版及国内更新网络修复。"
 }
