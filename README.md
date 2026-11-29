@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.26`（发布于 `2026-11-29T07:54:07Z`）
-- **立即下载**：[WeVault-win64-portable.zip（29.28 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.28`（发布于 `2026-11-29T08:37:51Z`）
+- **立即下载**：[WeVault-win64-portable.zip（29.29 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`638873dd89197caf6eadbafc9f742c88b044f4b704c3e233bcd54a5f1ebd2360`
+- **安装包 SHA-256 校验值**：`c4d75fadd1c1d9cd963cee3824df622e3d31a73fbb9f6d004d86bc6e55a3c59d`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.26）
+## 最近更新（v0.3.28）
 
-来源标签按微信、QQ、飞书、钉钉、企业微信、浏览器、剪贴板、拖拽、临时扫描分别配色；文件列表「来源」列表头与内容居中；删除时可选只删源文件、只删保险箱备份或两者都删，并会提示找不到配对的情况；归类规则新增「打标签并移入子目录」第三种动作；修复文件重命名后标签丢失的老问题。
+性能优化：进入「查找文件」页不再自动全盘遍历；大文件查找改为后台扫描，边扫边出结果并显示进度，界面不再卡顿；同样条件的扫描结果落盘保存，重启后直接秒开（文件有变动会自动重扫）；授权根校验加短缓存，批量备份与检索整体加快。

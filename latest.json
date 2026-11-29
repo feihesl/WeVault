@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.26",
-  "tag": "v0.3.26",
-  "published_at": "2026-11-29T07:54:07Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.26/WeVault-win64-portable.zip",
-  "sha256": "638873dd89197caf6eadbafc9f742c88b044f4b704c3e233bcd54a5f1ebd2360",
-  "size_mb": 29.28,
-  "notes": "来源标签按微信、QQ、飞书、钉钉、企业微信、浏览器、剪贴板、拖拽、临时扫描分别配色；文件列表「来源」列表头与内容居中；删除时可选只删源文件、只删保险箱备份或两者都删，并会提示找不到配对的情况；归类规则新增「打标签并移入子目录」第三种动作；修复文件重命名后标签丢失的老问题。"
+  "version": "0.3.28",
+  "tag": "v0.3.28",
+  "published_at": "2026-11-29T08:37:51Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.28/WeVault-win64-portable.zip",
+  "sha256": "c4d75fadd1c1d9cd963cee3824df622e3d31a73fbb9f6d004d86bc6e55a3c59d",
+  "size_mb": 29.29,
+  "notes": "性能优化：进入「查找文件」页不再自动全盘遍历；大文件查找改为后台扫描，边扫边出结果并显示进度，界面不再卡顿；同样条件的扫描结果落盘保存，重启后直接秒开（文件有变动会自动重扫）；授权根校验加短缓存，批量备份与检索整体加快。"
 }
