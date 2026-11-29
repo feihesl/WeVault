@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.22",
-  "tag": "v0.3.22",
-  "published_at": "2026-11-29T06:20:21Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.22/WeVault-win64-portable.zip",
-  "sha256": "bdc1d5dbfd3ea65473d56684f25c31fd600e16409049e095db2c994852cb6751",
-  "size_mb": 29.27,
-  "notes": "新增回收站页：删除的保险箱文件可在应用内查看与一键还原（源目录原件仍进系统回收站）；保险箱可导出为带校验清单的 ZIP 并在新电脑恢复，逐文件核对摘要、绝不覆盖已有文件；支持把文件直接拖进窗口或粘贴剪贴板截图入库；新增自动归类规则，按文件名关键词、来源、文件类型自动打标签或移入子目录，并可一键应用到现有文件。"
+  "version": "0.3.25",
+  "tag": "v0.3.25",
+  "published_at": "2026-11-29T07:32:09Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.25/WeVault-win64-portable.zip",
+  "sha256": "925c9d50fdd0775ec69f5794166bdc938dd5a26482e174977ab9c9e91b7f0f2c",
+  "size_mb": 29.28,
+  "notes": "界面整理：顶部操作条改为左对齐；首页去掉「发现的常用目录」与「最近备份」；大文件查找并入「查找文件」一页；换机与备份包移入设置-隐私与数据，自动归类独立成左侧板块；卡片边线更清晰、深色模式提亮。新增：查找文件页可把范围选为「指定文件夹（临时扫描）」，对任意挑选的目录做只读大文件扫描（不登记授权、带深度与时间上限）。修复：粘贴截图无法识别复制的文件、拖拽入库不触发。"
 }
