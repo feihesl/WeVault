@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.13`（发布于 `2026-11-29T03:55:12Z`）
-- **立即下载**：[WeVault-win64-portable.zip（29.22 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.18`（发布于 `2026-11-29T05:01:47Z`）
+- **立即下载**：[WeVault-win64-portable.zip（29.24 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`d0c59256b7901234e3fb32acc9919252e5685052955506ae7c2add9f17fb43ae`
+- **安装包 SHA-256 校验值**：`339de871abb5a871740ac63e852d00e0482f568d6a7f5dab02cc6879a3a52d5c`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.13）
+## 最近更新（v0.3.18）
 
-修复自动备份去重补索引崩溃（文件已入保险箱却报失败且搜不到）；文字性图片备份改为限流并发并复用识别结果，批量扫描由分钟级降到十秒级、重复扫描亚秒级；缺少中文识别组件时明确提示；自动更新不再强依赖被重置的清单域名，下载失败自动重试并留痕，更新失败时自动拉回微存。
+所有文件列表新增「类型」列，来源一列具体到微信、QQ、飞书、钉钉、企业微信；首页新增「最近备份」并重排布局，卡片铺满可视区；新增标签与收藏，可批量打标签、按标签筛选；搜索框支持 来源:微信 类型:pdf 日期:今年 前缀（其余照常当关键词），并可保存常用搜索一键复用；保险箱支持网格视图与图片缩略图，点击文件名即可内置预览图片与文档正文。
