@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.11",
-  "tag": "v0.3.11",
-  "published_at": "2026-11-29T02:21:17Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.11/WeVault-win64-portable.zip",
-  "sha256": "950f016fcdf8eaff229b36b525385a9157de4c1da76fdadc0a536984042cca3f",
+  "version": "0.3.12",
+  "tag": "v0.3.12",
+  "published_at": "2026-11-29T02:29:35Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.12/WeVault-win64-portable.zip",
+  "sha256": "8c51c4144f00c2ee8ae8f3832ad4d5d661c757de51761e73e312326f2189598b",
   "size_mb": 29.83,
-  "notes": "微存 WeVault v0.3.11 功能优化与稳定性更新。"
+  "notes": "微存 WeVault v0.3.12 功能优化与稳定性更新。"
 }
