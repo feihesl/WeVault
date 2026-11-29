@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.9`（发布于 `2026-11-28T14:51:11Z`）
+- **最新版本**：`v0.3.10`（发布于 `2026-11-29T01:59:59Z`）
 - **立即下载**：[WeVault-win64-portable.zip（29.83 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`001c00294d0474906257d70ee4de0f2f6c7497b1dd610788bcc3a8507a0f8aea`
+- **安装包 SHA-256 校验值**：`779542d84f4cd89e117c12ba173f3d52ccaf866c0904b4423c5f1403ab5ad4c0`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.9）
+## 最近更新（v0.3.10）
 
-合入单文件增量索引、保险箱体检、微信/QQ自动下载引导、桌面快捷方式、左下角常驻更新弹窗、开机自启、托盘最小化、极速发版及国内更新网络修复。
+新增可选文字性图片自动备份（过滤极小缩略图、超10字自动备份并支持搜图内文字）；全部多选列表新增全选与取消全选；修复未成功备份列表误报非文档缓存。
