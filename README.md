@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.18`（发布于 `2026-11-29T05:01:47Z`）
-- **立即下载**：[WeVault-win64-portable.zip（29.24 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.22`（发布于 `2026-11-29T06:20:21Z`）
+- **立即下载**：[WeVault-win64-portable.zip（29.27 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`339de871abb5a871740ac63e852d00e0482f568d6a7f5dab02cc6879a3a52d5c`
+- **安装包 SHA-256 校验值**：`bdc1d5dbfd3ea65473d56684f25c31fd600e16409049e095db2c994852cb6751`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.18）
+## 最近更新（v0.3.22）
 
-所有文件列表新增「类型」列，来源一列具体到微信、QQ、飞书、钉钉、企业微信；首页新增「最近备份」并重排布局，卡片铺满可视区；新增标签与收藏，可批量打标签、按标签筛选；搜索框支持 来源:微信 类型:pdf 日期:今年 前缀（其余照常当关键词），并可保存常用搜索一键复用；保险箱支持网格视图与图片缩略图，点击文件名即可内置预览图片与文档正文。
+新增回收站页：删除的保险箱文件可在应用内查看与一键还原（源目录原件仍进系统回收站）；保险箱可导出为带校验清单的 ZIP 并在新电脑恢复，逐文件核对摘要、绝不覆盖已有文件；支持把文件直接拖进窗口或粘贴剪贴板截图入库；新增自动归类规则，按文件名关键词、来源、文件类型自动打标签或移入子目录，并可一键应用到现有文件。
