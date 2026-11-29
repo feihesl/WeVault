@@ -3,9 +3,9 @@
   "name_zh": "微存",
   "version": "0.3.12",
   "tag": "v0.3.12",
-  "published_at": "2026-11-29T02:29:35Z",
+  "published_at": "2026-11-29T02:57:33Z",
   "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.12/WeVault-win64-portable.zip",
-  "sha256": "8c51c4144f00c2ee8ae8f3832ad4d5d661c757de51761e73e312326f2189598b",
+  "sha256": "a8b386c04de30910df5fe3245740af49357bca04e4b1999a94e289929c1f7269",
   "size_mb": 29.83,
   "notes": "微存 WeVault v0.3.12 功能优化与稳定性更新。"
 }
