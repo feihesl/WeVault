@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.12`（发布于 `2026-11-29T02:57:33Z`）
-- **立即下载**：[WeVault-win64-portable.zip（29.83 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.13`（发布于 `2026-11-29T03:55:12Z`）
+- **立即下载**：[WeVault-win64-portable.zip（29.22 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`a8b386c04de30910df5fe3245740af49357bca04e4b1999a94e289929c1f7269`
+- **安装包 SHA-256 校验值**：`d0c59256b7901234e3fb32acc9919252e5685052955506ae7c2add9f17fb43ae`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.12）
+## 最近更新（v0.3.13）
 
-微存 WeVault v0.3.12 功能优化与稳定性更新。
+修复自动备份去重补索引崩溃（文件已入保险箱却报失败且搜不到）；文字性图片备份改为限流并发并复用识别结果，批量扫描由分钟级降到十秒级、重复扫描亚秒级；缺少中文识别组件时明确提示；自动更新不再强依赖被重置的清单域名，下载失败自动重试并留痕，更新失败时自动拉回微存。
