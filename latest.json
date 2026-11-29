@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.10",
-  "tag": "v0.3.10",
-  "published_at": "2026-11-29T01:59:59Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.10/WeVault-win64-portable.zip",
-  "sha256": "779542d84f4cd89e117c12ba173f3d52ccaf866c0904b4423c5f1403ab5ad4c0",
+  "version": "0.3.11",
+  "tag": "v0.3.11",
+  "published_at": "2026-11-29T02:21:17Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.11/WeVault-win64-portable.zip",
+  "sha256": "950f016fcdf8eaff229b36b525385a9157de4c1da76fdadc0a536984042cca3f",
   "size_mb": 29.83,
-  "notes": "新增可选文字性图片自动备份（过滤极小缩略图、超10字自动备份并支持搜图内文字）；全部多选列表新增全选与取消全选；修复未成功备份列表误报非文档缓存。"
+  "notes": "微存 WeVault v0.3.11 功能优化与稳定性更新。"
 }
