@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.34`（发布于 `2026-12-01T02:57:20Z`）
-- **立即下载**：[WeVault-win64-portable.zip（29.30 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.35`（发布于 `2026-12-01T03:11:42Z`）
+- **立即下载**：[WeVault-win64-portable.zip（29.31 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`a540b8069f76a6a86d9d025c6b77b54dbd44d189defd5ddbf3fb2eb91ff9c153`
+- **安装包 SHA-256 校验值**：`a0822d04329a9f9f2a4d8692cc152e8d6597cf43ad0818c90bb040fba656d80d`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.34）
+## 最近更新（v0.3.35）
 
-新增删除保护：定期检查 U 盘/移动硬盘自带回收站，把被误删的文档与图片复制进保险箱（只复制，不清空系统回收站），可在设置里开关、限制单文件体积、手动「检查并救回」。修复：保险箱体检在有备份失败记录时报错；删除保护救回的文件名丢失原始名称。
+新增：备份包口令加密（导出可设密码，换机恢复需同一口令；AES-256-CBC + HMAC-SHA256，走系统自带加密，不引入第三方库）；「体检保险箱」新增一键修复，按台账把缺失文件重新归档；回收站可设保留天数自动清理；大文件结果列出来前自动剔除已不存在的旧记录。改进：备份失败时台账记录真实原因，体检直接显示。
