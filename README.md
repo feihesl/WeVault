@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.32`（发布于 `2026-11-29T23:30:02Z`）
-- **立即下载**：[WeVault-win64-portable.zip（29.29 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.34`（发布于 `2026-12-01T02:57:20Z`）
+- **立即下载**：[WeVault-win64-portable.zip（29.30 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`4a801d99a332dc7252067736c2f72f88be0f17948b5d8b6b156fd939ed154e32`
+- **安装包 SHA-256 校验值**：`a540b8069f76a6a86d9d025c6b77b54dbd44d189defd5ddbf3fb2eb91ff9c153`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.32）
+## 最近更新（v0.3.34）
 
-查找文件页合并为一条筛选栏、只保留一个「搜索」按钮（有关键词搜全文，留空按体积/类型/范围列文件），删除独立的大文件结果表格、结果并入统一列表；自动归类规则新增「打开目录」按钮；界面「查找大文件」字样统一为「查找文件」。
+新增删除保护：定期检查 U 盘/移动硬盘自带回收站，把被误删的文档与图片复制进保险箱（只复制，不清空系统回收站），可在设置里开关、限制单文件体积、手动「检查并救回」。修复：保险箱体检在有备份失败记录时报错；删除保护救回的文件名丢失原始名称。
