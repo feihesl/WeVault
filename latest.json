@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.35",
-  "tag": "v0.3.35",
-  "published_at": "2026-12-01T03:11:42Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.35/WeVault-win64-portable.zip",
-  "sha256": "a0822d04329a9f9f2a4d8692cc152e8d6597cf43ad0818c90bb040fba656d80d",
+  "version": "0.3.36",
+  "tag": "v0.3.36",
+  "published_at": "2026-12-02T11:47:38Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.36/WeVault-win64-portable.zip",
+  "sha256": "923c71bf34cb18c660d2857cd8f4a118e6912cf12b83f73ff0987c7ddbaff657",
   "size_mb": 29.31,
-  "notes": "新增：备份包口令加密（导出可设密码，换机恢复需同一口令；AES-256-CBC + HMAC-SHA256，走系统自带加密，不引入第三方库）；「体检保险箱」新增一键修复，按台账把缺失文件重新归档；回收站可设保留天数自动清理；大文件结果列出来前自动剔除已不存在的旧记录。改进：备份失败时台账记录真实原因，体检直接显示。"
+  "notes": "完善：新增单实例保护（双开会切回已开窗口，不再重复监听与重复归档）；启动 4 秒后自动做一次轻量体检，发现缺失或失败会提示；查找文件新增顺序选择（相关度/最新/最早/最大）；网格与列表视图的选择会被记住；大文件结果会注明共匹配多少、当前只列出前多少个。"
 }
