@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.40`（发布于 `2026-12-02T14:44:29Z`）
-- **立即下载**：[WeVault-win64-portable.zip（32.66 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.41`（发布于 `2026-12-02T15:01:44Z`）
+- **立即下载**：[WeVault-win64-portable.zip（32.67 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`2f9c8394ef9ec1d485ca37364316ee8b75e99d652c50dfb714cc8d8a935b46cb`
+- **安装包 SHA-256 校验值**：`5cc0fc4ec00594cf7069676a567f78889b5c057a25884d9e84fc9e816fdf6fc5`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.40）
+## 最近更新（v0.3.41）
 
-保险箱加密三期：新增「加密现有文件」，把保险箱里已有的明文文件就地加密（加密前逐个核对内容摘要，校验不过的保持明文不动，可反复执行）；回收站里的文件一并加密；退出与启动时自动清理解密用的临时副本。
+新增多保险箱同时管理：回收站可切换「全部保险箱」并显示来源箱、还原按条目所属保险箱执行，搜索与查找天然覆盖全部保险箱；新增备份计划：可设为「等电脑空闲 N 分钟后」或「只在指定时段」自动备份，实时监听触发的备份会延后并在条件恢复后自动补上，手动与批量备份不受限制。
