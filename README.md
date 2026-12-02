@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.37`（发布于 `2026-12-02T13:18:06Z`）
-- **立即下载**：[WeVault-win64-portable.zip（29.31 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.38`（发布于 `2026-12-02T13:36:22Z`）
+- **立即下载**：[WeVault-win64-portable.zip（32.65 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`9abf63208ec42d472e8ea1ed4c04950d7f29bbe7b1fe69554e79d3290b8da7f6`
+- **安装包 SHA-256 校验值**：`e8315202916b678e4de17a24e70ae2bf128fd8ecb1ddad3c0c04cb1a8ce4291f`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.37）
+## 最近更新（v0.3.38）
 
-新增重复文件清理：按内容摘要检查保险箱里同一文件的多余副本，给出可回收空间，并可一键把多余副本移入回收站（可还原，不会直接删）。修复：台账查询语句里重复选取同一列。
+加密一期（不动现有文件）：可建立保险箱主密钥并用口令保护；密钥由 Windows DPAPI 托管在本机、同账户免输口令，换机或重装时凭口令取回。本版只建立密钥与口令，文件级加密在下一版启用。新增依赖 cryptography（Apache-2.0/BSD）已写入第三方声明。
