@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.39",
-  "tag": "v0.3.39",
-  "published_at": "2026-12-02T13:54:36Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.39/WeVault-win64-portable.zip",
-  "sha256": "8e00215b8833a1fad1883ce3753426867bf7566e614ebd59d8c132f142894220",
+  "version": "0.3.40",
+  "tag": "v0.3.40",
+  "published_at": "2026-12-02T14:44:29Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.40/WeVault-win64-portable.zip",
+  "sha256": "2f9c8394ef9ec1d485ca37364316ee8b75e99d652c50dfb714cc8d8a935b46cb",
   "size_mb": 32.66,
-  "notes": "保险箱加密二期：开启后新归档文件以 AES-256-GCM 加密落盘，打开、预览、搜索、回收站还原、导出与换机都自动解密；旧明文文件与密文可混合存放，去重与体检仍按明文内容判断。设置里新增加密新归档内容的开关（需先建立密钥）。"
+  "notes": "保险箱加密三期：新增「加密现有文件」，把保险箱里已有的明文文件就地加密（加密前逐个核对内容摘要，校验不过的保持明文不动，可反复执行）；回收站里的文件一并加密；退出与启动时自动清理解密用的临时副本。"
 }
