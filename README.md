@@ -8,10 +8,10 @@
 
 ## 直接下载使用
 
-- **最新版本**：`v0.3.38`（发布于 `2026-12-02T13:36:22Z`）
-- **立即下载**：[WeVault-win64-portable.zip（32.65 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
+- **最新版本**：`v0.3.39`（发布于 `2026-12-02T13:54:36Z`）
+- **立即下载**：[WeVault-win64-portable.zip（32.66 MB）](https://github.com/feihesl/WeVault/releases/latest/download/WeVault-win64-portable.zip)
 - **全部历史版本**：[GitHub Releases 页面](https://github.com/feihesl/WeVault/releases)
-- **安装包 SHA-256 校验值**：`e8315202916b678e4de17a24e70ae2bf128fd8ecb1ddad3c0c04cb1a8ce4291f`
+- **安装包 SHA-256 校验值**：`8e00215b8833a1fad1883ce3753426867bf7566e614ebd59d8c132f142894220`
 
 ### 使用方法
 1. 下载上方的 `WeVault-win64-portable.zip` 并**完整解压**到一个文件夹（如 `D:\WeVault`）。
@@ -29,6 +29,6 @@
 
 ---
 
-## 最近更新（v0.3.38）
+## 最近更新（v0.3.39）
 
-加密一期（不动现有文件）：可建立保险箱主密钥并用口令保护；密钥由 Windows DPAPI 托管在本机、同账户免输口令，换机或重装时凭口令取回。本版只建立密钥与口令，文件级加密在下一版启用。新增依赖 cryptography（Apache-2.0/BSD）已写入第三方声明。
+保险箱加密二期：开启后新归档文件以 AES-256-GCM 加密落盘，打开、预览、搜索、回收站还原、导出与换机都自动解密；旧明文文件与密文可混合存放，去重与体检仍按明文内容判断。设置里新增加密新归档内容的开关（需先建立密钥）。
