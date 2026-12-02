@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.36",
-  "tag": "v0.3.36",
-  "published_at": "2026-12-02T11:47:38Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.36/WeVault-win64-portable.zip",
-  "sha256": "923c71bf34cb18c660d2857cd8f4a118e6912cf12b83f73ff0987c7ddbaff657",
+  "version": "0.3.37",
+  "tag": "v0.3.37",
+  "published_at": "2026-12-02T13:18:06Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.37/WeVault-win64-portable.zip",
+  "sha256": "9abf63208ec42d472e8ea1ed4c04950d7f29bbe7b1fe69554e79d3290b8da7f6",
   "size_mb": 29.31,
-  "notes": "完善：新增单实例保护（双开会切回已开窗口，不再重复监听与重复归档）；启动 4 秒后自动做一次轻量体检，发现缺失或失败会提示；查找文件新增顺序选择（相关度/最新/最早/最大）；网格与列表视图的选择会被记住；大文件结果会注明共匹配多少、当前只列出前多少个。"
+  "notes": "新增重复文件清理：按内容摘要检查保险箱里同一文件的多余副本，给出可回收空间，并可一键把多余副本移入回收站（可还原，不会直接删）。修复：台账查询语句里重复选取同一列。"
 }
