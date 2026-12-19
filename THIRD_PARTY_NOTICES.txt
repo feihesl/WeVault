@@ -1,4 +1,4 @@
-WeVault (微匣) — Third-Party Software Notices & Verbatim Licenses
+WeVault (微存) — Third-Party Software Notices & Verbatim Licenses
 =====================================================================
 
 本随包声明清单按实际打入 Windows 便携包的全部运行期组件生成。
@@ -9,7 +9,8 @@ WeVault (微匣) — Third-Party Software Notices & Verbatim Licenses
 
 - bottle 0.13.4 | MIT | licenses/bottle-0.13.4/LICENSE
 - cffi 2.1.1 | MIT-0 | licenses/cffi-2.1.1/LICENSE
-- clr_loader 0.3.1 | UNKNOWN | licenses/clr_loader-0.3.1/LICENSE
+- clr_loader 0.3.1 | MIT (via LICENSE file) | licenses/clr_loader-0.3.1/LICENSE
+- cryptography 44.0.3 | Apache-2.0 OR BSD-3-Clause | licenses/cryptography-44.0.3/LICENSE, licenses/cryptography-44.0.3/LICENSE.APACHE, licenses/cryptography-44.0.3/LICENSE.BSD
 - et_xmlfile 2.0.0 | MIT | licenses/et_xmlfile-2.0.0/AUTHORS.txt, licenses/et_xmlfile-2.0.0/LICENCE.python, licenses/et_xmlfile-2.0.0/LICENCE.rst
 - lxml 6.1.3 | BSD-3-Clause | licenses/lxml-6.1.3/LICENSE.txt, licenses/lxml-6.1.3/LICENSES.txt
 - openpyxl 3.1.5 | MIT | licenses/openpyxl-3.1.5/LICENCE.rst
