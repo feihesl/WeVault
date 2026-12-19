@@ -1,11 +1,11 @@
 {
   "app": "WeVault",
   "name_zh": "微存",
-  "version": "0.3.41",
-  "tag": "v0.3.41",
-  "published_at": "2026-12-02T15:01:44Z",
-  "download_url": "https://github.com/feihesl/WeVault/releases/download/v0.3.41/WeVault-win64-portable.zip",
-  "sha256": "5cc0fc4ec00594cf7069676a567f78889b5c057a25884d9e84fc9e816fdf6fc5",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "published_at": "2026-12-19T01:28:20Z",
+  "download_url": "https://github.com/feihesl/WeVault/releases/download/v1.0.0/WeVault-win64-portable.zip",
+  "sha256": "9e1b004f0d959bdbad1114c12ea4080f906509629048c864485d1943211d68bd",
   "size_mb": 32.67,
-  "notes": "新增多保险箱同时管理：回收站可切换「全部保险箱」并显示来源箱、还原按条目所属保险箱执行，搜索与查找天然覆盖全部保险箱；新增备份计划：可设为「等电脑空闲 N 分钟后」或「只在指定时段」自动备份，实时监听触发的备份会延后并在条件恢复后自动补上，手动与批量备份不受限制。"
+  "notes": "微存 WeVault 1.0 正式版：功能与上一版一致，版本号定版为 1.0.0。恢复普通 ZIP 备份包时口令可留空直接继续；导出与恢复对话框文案更清晰；修正第三方组件声明中的名称与许可信息。已下载旧版本的用户可直接双击目录中的「检查并更新微存.bat」升级。"
 }
